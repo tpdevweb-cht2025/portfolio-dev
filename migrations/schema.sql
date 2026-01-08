@@ -63,7 +63,18 @@ CREATE TABLE `customers` (
         'TPE/PME',
         'Artisans',
         'Associations',
-        'Administration'
+        'Administration',
+        'Collectivités',
+        'Startups',
+        'ETI',
+        'Grand compte',
+        'Commerçants',
+        'Professions libérales',
+        'ONG',
+        'Établissements publics',
+        'Fédérations',
+        'Coopératives',
+        'Franchises'
     ) NOT NULL,
     `city_id` BIGINT UNSIGNED NOT NULL
 );

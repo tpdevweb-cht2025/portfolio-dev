@@ -473,6 +473,17 @@ $customerTypes = [
     'Artisans',
     'Associations',
     'Administration',
+    'Collectivités',
+    'Startups',
+    'ETI',
+    'Grand compte',
+    'Commerçants',
+    'Professions libérales',
+    'ONG',
+    'Établissements publics',
+    'Fédérations',
+    'Coopératives',
+    'Franchises',
 ];
 
 
