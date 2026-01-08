@@ -613,6 +613,13 @@ function console($message)
     echo $message . "\n";
 }
 
+function generateDateFromToday($minDays = -300, $maxDays = 300)
+{
+    $today = time();
+    $randomDays = rand($minDays, $maxDays);
+    return date('Y-m-d', strtotime("$randomDays days", $today));
+}
+
 // ==================== INSERTION DES DONNÉES ====================
 
 console("🚀 Début du seeding...\n");
@@ -779,7 +786,7 @@ $projectDescriptions = [
 for ($i = 0; $i < $numProjects; $i++) {
     $title = $projectTitles[array_rand($projectTitles)] . " " . rand(1, 100);
     $description = $projectDescriptions[array_rand($projectDescriptions)];
-    $startDate = generateDate(2020, 2024);
+    $startDate = generateDateFromToday(-300, 2);
     $endDate = date('Y-m-d', strtotime($startDate . ' +' . rand(30, 365) . ' days'));
     $url = generateUrl($title);
     $customerId = $customerIds[array_rand($customerIds)];
